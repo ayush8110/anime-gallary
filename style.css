@@ -1,0 +1,253 @@
+body{
+    /* border: solid rgb(255, 0, 0); */
+    height:200vh;
+    width: 1000px;
+    background-color: rgb(255, 255, 255);
+    background-image: linear-gradient(to right, rgb(68, 65, 65), rgb(147, 144, 144));
+}
+
+.highlight{
+    color: rgb(86, 83, 83);
+    text-shadow: 1px 1px rgb(0, 0, 0);
+
+}
+
+.navbar{
+    position:absolute;
+    top:0px;
+    left: 0px;
+    width: 1520px;
+    margin-top:0px;
+    opacity: 40%;
+    /* border: solid; */
+    height: 50px;
+    margin-bottom:200px;
+    background-color: rgb(136, 133, 133);
+    /* border-radius: 20px; */
+    opacity: 100%;
+}
+
+.container1{
+    box-shadow: 5px 5px;
+    background-image: linear-gradient(to right,#7f7f7f,#e5e5e5);    
+    background-color: rgb(12, 12, 12);
+    border-radius: 20px;
+    /* border: solid; */
+    margin:100px 200px 0px 100px;
+    height:300px;
+    width:1100px;
+    
+}
+
+.container2{
+    /* border: solid; */
+    margin:200px 500px 0px 90px;
+    height:400px;
+    width: 400px;
+    
+}
+
+.container3{
+    /* border: solid; */
+    margin:200px 500px 0px 90px;
+    height:400px;
+    width: 400px;
+}
+
+.container4{
+    /* border: solid; */
+    margin:200px 500px 0px 90px;
+    height:400px;
+    width: 400px;
+}
+
+.container5{
+    /* border: solid; */
+    margin:200px 1000px 0px 90px;
+    height:400px;
+    width: 400px;
+    
+}
+
+.container6{
+    /* border: solid; */
+    margin:200px 1000px 0px 90px;
+    height:400px;
+    width: 400px;
+    
+}
+
+.container7{
+    /* border: solid; */
+    margin:200px 1000px 0px 90px;
+    height:400px;
+    width: 400px;
+     
+}
+
+.containerGrid{
+    padding-left: -10px;
+    /* border: solid; */
+    height:1500px;
+    width:1400px;
+    display: grid;
+    grid-template-columns: 250px 250px 250px;
+    grid-template-rows: 500px 500px 500px 500px 500px ;
+    gap:200px;
+}
+
+.img0{
+    border-radius: 20%;
+    border: solid rgb(55, 55, 55) 3px;
+    height: 100px;
+    width:100px;
+    margin:30px 0px 0px 30px;
+}
+.img1{
+    border-radius: 20%;
+    border: solid rgb(55, 55, 55) 3px;
+    height: 100px;
+    width:100px;
+    /* border: solid; */
+    height: 100px;
+    width:100px;
+    margin:30px 0px 0px 30px;
+}
+.img2{
+    border-radius: 20%;
+    border: solid rgb(55, 55, 55) 3px;
+    height: 100px;
+    width:100px;
+    border-radius: 20%;
+    /* border: solid; */
+    margin:30px 0px 0px 30px;
+}
+.img3{
+    border-radius: 20%;
+    border: solid rgb(55, 55, 55) 3px;
+    height: 100px;
+    width:100px;
+    margin:30px 0px 0px 30px;
+}
+.img4{
+    border-radius: 20%;
+    border: solid rgb(55, 55, 55) 3px;
+    height: 100px;
+    width:100px;
+    /* border: solid; */
+    margin:30px 0px 0px 30px;
+}
+.img5{
+    border-radius: 20%;
+    border: solid rgb(55, 55, 55) 3px;
+    height: 100px;
+    width:100px;
+    /* border: solid; */
+    height: 100px;
+    width:100px;
+    margin:30px 0px 0px 30px;
+}
+.img6{
+    border-radius: 20%;
+    border: solid rgb(55, 55, 55) 3px;
+    height: 100px;
+    width:100px;
+    /* border: solid; */
+    height: 100px;
+    width:100px;
+    margin:30px 0px 0px 30px;
+}
+h1{
+    text-shadow: 2px 2px rgb(0, 0, 0);
+    color: white;
+    font-family: "Freeman", sans-serif;
+    padding-left:0px;
+    padding-top: 6px;
+    font-size: 25px;
+    font-weight:400;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    margin-top: 5px;
+    margin-right: 200px;
+}
+
+.container1 > p{
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+    word-spacing: 5px;
+    font-size:15px;
+    margin-left:10px;
+    color: rgb(0, 0, 0);
+    width:1000px;
+}
+
+.navContainer{
+    font-size: 15px;
+    /* border: solid white; */
+    height:40px;
+    display: flex;
+    padding:0px 0px 10px 50px ;
+    font-family: "Freeman", sans-serif;
+    gap: 300px ;
+    /* border: solid white; */
+}
+
+.navContainer >  h2{
+    font-size:15px;
+    /* border: solid; */
+    color: white;
+    font-family: "Freeman", sans-serif;
+    padding-left:40px;
+    padding-top: 10px;
+    /* font-size: 15px; */
+    font-weight:200;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+    margin-top:5px;
+}
+
+.containerGrid > div{
+    background-image: linear-gradient(to right,#7f7f7f,#e5e5e5);    
+    border-radius: 20px;
+    font-size: 15px;
+    color: white;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+    box-shadow: rgb(46, 44, 44) 5px 5px;
+}
+
+.containerGrid > div > p{
+    color:black;
+    text-align: center;
+    /* border: solid; */
+    width:300px;
+    margin-left:50px;
+}
+
+.headerContainer{
+    background-color:black;
+    position: absolute;
+    left: 0px;;
+    background-color: rgb(136, 133, 133);
+    /* border:solid; */
+    text-align: center;
+    width:2000px;
+    margin-top:0px;
+    opacity: 40%;
+    /* border: solid; */
+    height: 50px;
+    margin-bottom:200px;
+    background-color: rgb(57, 57, 57);
+    /* border-radius: 20px; */
+    opacity: 100%;
+}
+
+.headerContainer > h1{
+    font-weight: 300;
+    /* text-transform: capitalize; */
+    position: absolute;
+    left:100px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-shadow: 2px 2px rgb(0, 0, 0);
+    font-size:40px;
+}
